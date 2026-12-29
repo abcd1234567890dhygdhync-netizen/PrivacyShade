@@ -3,7 +3,7 @@
 تطبيق أندرويد خفيف جدًا (**63 كيلوبايت فقط**) يضيف فلتر تعتيم برمجي على جوانب الشاشة (أو أعلى/أسفل، أو إطار كامل، أو شبكة دقيقة) لحماية خصوصيتك أثناء التصفح أو الكتابة في الأماكن العامة.
 
 ## التحميل المباشر (APK)
-حمّل أحدث نسخة جاهزة للتثبيت من صفحة [Releases](https://github.com/abcd1234567890dhygdhync-netizen/PrivacyShade/releases/latest) (`PrivacyShade-v1.0.apk`).
+اضغط هنا للتحميل المباشر على هاتفك الأندرويد: **[تحميل PrivacyShade-v1.0.apk (63 KB)](https://github.com/abcd1234567890dhygdhync-netizen/PrivacyShade/raw/main/releases/PrivacyShade-v1.0.apk)**
 
 ## المميزات
 - **حجم فائق الخفة:** ~63 KB فقط، بدون مكتبات خارجية أو إعلانات أو صلاحية إنترنت.
